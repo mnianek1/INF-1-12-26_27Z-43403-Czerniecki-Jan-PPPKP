@@ -1,33 +1,42 @@
 def is_equal(a, b):
     # Check if a is equal to b.
-    pass
+    return a==b
 
 
 def is_greater(a, b):
     # Check if a is greater than b.
-    pass
+    return a>b
 
 
 def is_less(a, b):
     # Check if a is less than b.
-    pass
+    return a<b
 
 
 def is_between(value, lower, upper):
     # Check if value is between lower and upper, including both ends.
-    pass
+    return value>=lower and value<=upper
+        
 
 
 def compare(a, b):
     # Return whether a is less than, equal to, or greater than b.
-    pass
+    if a==b:
+        return "equal"
+    if a<b:
+        return "less"
+    if a>b:
+        return "greater"
 
 
 def are_all_equal(values):
     # Check if all values are the same.
-    pass
+    return len(set(values))<=1
 
 
 def max_of_three(a, b, c):
-    # Return the largest of the three values.
-    pass
+    t=[]
+    t.append(a)
+    t.append(b)
+    t.append(c)
+    return max(t)
